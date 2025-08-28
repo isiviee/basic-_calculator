@@ -23,5 +23,3 @@ else:
 
 # Display result
 print(f"{num1} {operation} {num2} = {result}")
-
-
